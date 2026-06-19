@@ -1,0 +1,29 @@
+# Delphi 빌드 산출물
+*.dcu
+*.~*
+*.local
+*.identcache
+*.projdata
+*.tvsconfig
+*.dsk
+*.map
+*.drc
+*.o
+*.obj
+*.stat
+*.rsm
+
+# 실행/바이너리 산출물
+*.exe
+*.dll
+*.bpl
+*.dcp
+
+# 빌드/IDE 임시 디렉토리
+__history/
+__recovery/
+__astcache/
+Win32/
+Win64/
+Debug/
+Release/
